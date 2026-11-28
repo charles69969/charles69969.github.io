@@ -148,7 +148,6 @@ footer {
     padding: 15px 32px;
     text-align: center;
     font-size: 23px;
-    font-family: "Jersey25-Regular", sans-serif;
     margin: 10px;
     transition: transform 0.2s ease-in-out, background 0.2s; 
     
@@ -220,6 +219,13 @@ button:active {
     display: flex;
     position: static;
 }
+
+.your-link-block:hover {
+    background: white;
+    color: #5289ff;
+    transform: scale(1.1);
+  }
+
 .link-icon-container {
     object-fit: fill;
     width: 64px;
