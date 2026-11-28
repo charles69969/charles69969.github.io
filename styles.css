@@ -35,17 +35,15 @@ body::before {
   opacity: 0.03;
   z-index: -1;
   pointer-events: none;
-  /* Add the animation here (adjust 15s to change speed) */
-  animation: scrollRight 15s linear infinite;
+  animation: scrollRight 15s linear infinite, scrollUp 20s linear infinite;
 }
 
 @keyframes scrollRight {
-  0% {
-    background-position: 0 0;
-  }
-  100% {
-    background-position: 240px 0;
-  }
+  100% { background-position-x: 240px; }
+}
+
+@keyframes scrollUp {
+  100% { background-position-y: -120px; }
 }
 
 
@@ -111,6 +109,7 @@ footer {
   }
 
   .navbar a {
+    cursor: url('cursor.png') 0 0, auto !important;
     float: left;
     display: block;
     color: white;
@@ -122,6 +121,7 @@ footer {
   }
 
   .navbar a.logo {
+  cursor: url('cursor.png') 0 0, auto !important;
   padding: 4px 5px;
 }
 
@@ -134,7 +134,7 @@ footer {
 
   /* Buttons */
   button {
-    cursor: pointer;
+    cursor: url('cursor.png') 0 0, auto !important;
     background-color: #004cff;
     border: 4px solid black;
     padding: 15px 32px;
@@ -147,12 +147,14 @@ footer {
   }
 
   button:hover {
+    cursor: url('cursor.png') 0 0, auto !important;
     box-shadow: 0 0 10px #5289ff;
     background-color: #5289ff;
     transform: scale(1.1);
   }
 
 button:active {
+  cursor: url('cursor.png') 0 0, auto !important;
   transform: scale(0.95);
 }
 
