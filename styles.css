@@ -46,6 +46,14 @@ body::before {
   100% { background-position-y: -120px; }
 }
 
+.denk-one-regular {
+  font-size: 45px;
+  font-family: "Denk One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  color: white;
+}
 
 h1 {
   font-size: 67px;
