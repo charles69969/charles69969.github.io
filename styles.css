@@ -35,6 +35,17 @@ body::before {
   opacity: 0.03;
   z-index: -1;
   pointer-events: none;
+  /* Add the animation here (adjust 15s to change speed) */
+  animation: scrollRight 15s linear infinite;
+}
+
+@keyframes scrollRight {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 240px 0;
+  }
 }
 
 
