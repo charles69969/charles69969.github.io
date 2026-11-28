@@ -81,6 +81,7 @@ p {
 
 .box {
   border: 3px outset white; 
+  border-radius: 15px;
   padding: 15px;
   margin-left: 400px;
   margin-right: 400px;
