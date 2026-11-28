@@ -15,7 +15,7 @@ body {
   flex-direction: column;
   padding-top: 60px;
   font-family: monospace;
-  cursor: url('cursor.png') 0 0, auto;
+  cursor: url('cursor.png') 0 0, auto !important;
 }
 
 
