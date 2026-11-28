@@ -42,6 +42,13 @@ h1 {
   color: white;
 }
 
+h2 {
+  font-size: 45px;
+  font-family: 'LastChance', sans-serif;
+  text-align: center;
+  color: white;
+}
+
 .cursive {
   font-family: cursive;
   color: white;
