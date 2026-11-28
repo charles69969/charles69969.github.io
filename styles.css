@@ -218,11 +218,11 @@ button:active {
     transition: filter .225s;
     display: flex;
     position: static;
+    transition: transform 0.2s ease-in-out, background 0.2s;
 }
 
 .your-link-block:hover {
     background: white;
-    color: #5289ff;
     transform: scale(1.1);
   }
 
