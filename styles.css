@@ -203,7 +203,7 @@ button:active {
     width: auto;
     height: auto;
     padding: 12px 12px 12px 24px;
-    font-family: 'LastChance', sans-serif;
+    font-family: "Denk One", sans-serif;
     font-size: 32px;
     font-style: normal;
     font-weight: 300;
@@ -221,7 +221,7 @@ button:active {
 }
 .link-name {
     text-align: center;
-    font-family: 'LastChance', sans-serif;
+    font-family: "Denk One", sans-serif;
     font-size: 40px;
     font-weight: 400;
 }
