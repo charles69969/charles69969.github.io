@@ -16,6 +16,18 @@ body {
   padding-top: 60px;
   font-family: monospace;
   cursor: url('cursor.png') 0 0, auto;
+  
+  /* Add the animation here (adjust 15s to change speed) */
+  animation: scrollRight 15s linear infinite;
+}
+
+@keyframes scrollRight {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 240px 0;
+  }
 }
 
 
