@@ -178,6 +178,7 @@ button:active {
   display: flex;
 }
   .collection-item {
+  cursor: url('cursor.png') 0 0, auto !important;
   text-align: left;
   min-width: 500px;
   padding-bottom: 0;
@@ -186,6 +187,7 @@ button:active {
   display: block;
 }
 .your-link-block {
+    cursor: url('cursor.png') 0 0, auto !important;
     color: #fff;
     text-align: center;
     text-transform: capitalize;
