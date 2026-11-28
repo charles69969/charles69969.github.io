@@ -56,7 +56,7 @@ h1 {
   color: white;
 }
 
-h2 {
+.subtitle {
   font-size: 45px;
   font-family: 'LastChance', sans-serif;
   text-align: center;
