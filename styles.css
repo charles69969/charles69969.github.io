@@ -63,8 +63,8 @@ h1 {
 }
 
 .mainlogo {
-  display: flex;
-  justify-content: center;
+  display: block;
+  margin: 0 auto;
   animation: shake 2s infinite;
 }
 
