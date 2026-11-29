@@ -59,6 +59,7 @@ h1 {
   font-family: 'LastChance', sans-serif;
   text-align: center;
   color: white;
+  animation: shake 2s infinite;
 }
 
 .subtitle {
@@ -67,7 +68,7 @@ h1 {
   text-align: center;
   color: white;
   transition: transform 0.2s ease-in-out;
-  animation: shake 5s infinite;
+  animation: shake 2s infinite;
 }
 
 .subtitle:hover {
